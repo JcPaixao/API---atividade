@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestão de Clientes</h1>
+        
+        <form id="client-form">
+            <div class="form-group">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" required placeholder="Digite o nome do cliente">
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required placeholder="Digite o e-mail do cliente">
+            </div>
+            <button type="submit">Cadastrar Cliente</button>
+        </form>
+
+        <hr>
+
+        <h2>Clientes Cadastrados</h2>
+        <ul id="client-list">
+            </ul>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
